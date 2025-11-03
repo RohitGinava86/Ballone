@@ -1,0 +1,104 @@
+<div 
+  class="navbar-area" 
+  [ngClass]="{'bg-color-transparent' : router.url === '/index-2', 'bg-with-color' : router.url === '/index-3'}"
+  [ngClass]="{'sticky': isSticky}"
+>
+  <div class="container-fluid">
+    <nav class="navbar navbar-expand-lg navbar-light" [class.active]="classApplied">
+      <!-- Logo on the left side -->
+      <a class="navbar-brand" routerLink="/">
+        <img src="assets/images/JLR.png" alt="Balloon Decoration">
+      </a>
+
+      <button class="navbar-toggler" type="button" (click)="toggleClass()">
+        <span class="burger-menu">
+          <span class="top-bar"></span>
+          <span class="middle-bar"></span>
+          <span class="bottom-bar"></span>
+        </span>
+      </button>
+
+      <!-- Navbar Items (Aligned to left) -->
+      <div class="collapse navbar-collapse">
+        <ul class="navbar-nav left-nav">
+          <li class="nav-item">
+            <a routerLink="/index-2" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+          </li>
+
+          <!-- About Us -->
+          <li class="nav-item">
+            <a href="javascript:void(0)" class="nav-link dropdown-toggle">About Us</a>
+            <ul class="dropdown-menu">
+              <li class="nav-item"><a routerLink="/about-us" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">About Us</a></li>
+              <li class="nav-item"><a routerLink="/meet-our-hosts" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Meet Our Hosts</a></li>
+            </ul>
+          </li>
+
+          <!-- Decoration -->
+          <li class="nav-item">
+            <a href="/decoration" class="nav-link">Decoration</a>
+          </li>
+
+          <!-- Register -->
+          <li class="nav-item">
+            <a routerLink="/register" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Register</a>
+          </li>
+
+          <!-- Login -->
+          <li class="nav-item">
+            <a routerLink="/login" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Login</a>
+          </li>
+
+          <!-- Profile Dropdown -->
+          <li class="nav-item dropdown">
+            <a href="javascript:void(0)" class="nav-link dropdown-toggle">
+              <img src="assets/images/ROH.jpg" alt="Profile" style="width: 30px; height: 30px; border-radius: 50%; margin-right: 6px;">
+              Profile
+            </a>
+            <ul class="dropdown-menu">
+              <li class="nav-item">
+                <a href="/profile" class="nav-link">View Profile</a>
+              </li>
+              <li class="nav-item">
+                <a routerLink="/setting" class="nav-link">Settings</a>
+              </li>
+              <li class="nav-item">
+                <a routerLink="/logout" class="nav-link">Logout</a>
+              </li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="others-options d-flex align-items-center">
+          <!-- Search Icon -->
+          <div class="option-item">
+            <div class="search-box" (click)="searchToggleClass()">
+              <i class="flaticon-loupe"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<!-- Search Overlay -->
+<div class="search-overlay" [class.search-overlay-active]="searchClassApplied">
+  <div class="d-table">
+    <div class="d-table-cell">
+      <div class="search-overlay-layer"></div>
+      <div class="search-overlay-layer"></div>
+      <div class="search-overlay-layer"></div>
+      <div class="search-overlay-close" (click)="searchToggleClass()">
+        <span class="search-overlay-close-line"></span>
+        <span class="search-overlay-close-line"></span>
+      </div>
+      <div class="search-overlay-form">
+        <form>
+          <input type="text" class="input-search" placeholder="Search here...">
+          <button type="submit"><i class="flaticon-loupe"></i></button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>

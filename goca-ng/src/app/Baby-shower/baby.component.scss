@@ -1,0 +1,69 @@
+.babyshower-page {
+  padding: 2rem;
+
+  .heading {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #ff69b4;
+  }
+
+  .decoration-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+  }
+
+  .decoration-card {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    transition: transform 0.3s;
+
+    &:hover {
+      transform: scale(1.03);
+    }
+
+    img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .content {
+      padding: 1rem;
+
+      h2 {
+        font-size: 1.3rem;
+        margin-bottom: 0.5rem;
+        color: #e91e63;
+      }
+
+      p {
+        font-size: 0.95rem;
+        color: #555;
+        margin-bottom: 0.5rem;
+
+        &.price {
+          font-weight: bold;
+          color: #e91e63;
+        }
+      }
+
+      .book-btn {
+        background-color: #e91e63;
+        color: white;
+        padding: 0.5rem 1.2rem;
+        border: none;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+
+        &:hover {
+          background-color: #c2185b;
+        }
+      }
+    }
+  }
+}

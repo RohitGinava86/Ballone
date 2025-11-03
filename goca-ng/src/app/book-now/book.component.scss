@@ -1,0 +1,133 @@
+.confirm-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px;
+  background-color: hsl(300, 43%, 82%);
+  min-height: 100vh;
+
+  .confirm-container {
+    background-color: hsl(60, 25%, 97%);
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 1200px;
+    border-radius: 1rem;
+  }
+
+  .confirm-heading {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ff4081;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .decoration-details {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    .image-section {
+      flex: 1;
+      max-width: 200px;
+      margin-right: 1rem;
+
+      img {
+        width: 100%;
+        border-radius: 10px;
+        object-fit: cover;
+      }
+    }
+
+    .details-section {
+      flex: 2;
+      .decoration-title {
+        font-size: 2rem;
+        font-weight: 600;
+        color: #333;
+        margin-bottom: 1rem;
+      }
+
+      .decoration-description {
+        font-size: 1rem;
+        color: #555;
+        margin-bottom: 1.5rem;
+      }
+
+      .decorator-name {
+        font-size: 1.2rem;
+        font-weight: 500;
+        color: #333;
+        margin-bottom: 1rem;
+      }
+
+      .rating {
+        font-size: 1rem;
+        color: #ff4081;
+        margin-bottom: 1.5rem;
+      }
+
+      .delivery-details,
+      .date-time,
+      .customization {
+        margin-bottom: 1.5rem;
+
+        label {
+          font-size: 1rem;
+          color: #333;
+          display: block;
+          margin-bottom: 0.5rem;
+        }
+
+        input,
+        textarea {
+          width: 100%;
+          padding: 0.8rem;
+          margin-bottom: 1rem;
+          border: 1px solid #ccc;
+          border-radius: 5px;
+        }
+
+        textarea {
+          min-height: 80px;
+        }
+      }
+    }
+  }
+
+  .confirm-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2rem;
+
+    .confirm-btn,
+    .cancel-btn {
+      padding: 1rem 2rem;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .confirm-btn {
+      background-color: #ff4081;
+      color: white;
+      transition: background-color 0.3s;
+
+      &:hover {
+        background-color: #e0336a;
+      }
+    }
+
+    .cancel-btn {
+      background-color: #f1f1f1;
+      color: #333;
+      transition: background-color 0.3s;
+
+      &:hover {
+        background-color: #ddd;
+      }
+    }
+  }
+}
